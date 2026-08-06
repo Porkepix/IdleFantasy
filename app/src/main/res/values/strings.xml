@@ -1264,7 +1264,7 @@
     <string name="achievement_town_one_maxed_name">Master Builder</string>
     <string name="achievement_town_one_maxed_desc">Upgrade any single town building to the maximum tier</string>
     <string name="achievement_town_all_maxed_name">Town of Legend</string>
-    <string name="achievement_town_all_maxed_desc">Upgrade all seven town buildings to the maximum tier</string>
+    <string name="achievement_town_all_maxed_desc">Upgrade all nine town buildings to the maximum tier</string>
     <string name="achievement_tower_first_floor_name">First Step</string>
     <string name="achievement_tower_first_floor_desc">Clear your first Infinite Tower floor</string>
     <string name="achievement_tower_floor_10_name">Tower Initiate</string>
