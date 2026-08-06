@@ -1475,6 +1475,12 @@ def gen_buildings() -> str:
                 return f"Blessing: {round(amount + 24)}h"
             case "farm_plots":
                 return f"+{amount} extra farming plot{"s" if amount > 1 else ""}"
+            case "queue_slots":
+                return f"+{amount} extra queue slot{"s" if amount > 1 else ""}"
+            case "secondary_material_save_chance":
+                return f"+{round(amount*100)}% chance to preserve secondary material"
+            case "player_session_speed_reduction":
+                return f"+{round(amount*100)}% reduction to player session duration"
             case _:
                 return f"+{amount} {bonus.replace("_", "").title()}"
 
@@ -1511,7 +1517,11 @@ def gen_buildings() -> str:
         "guild_hall": ("Guild Hall", "Reduces the quantity required for all guild quest targets."),
         "church": ("Church", f"Extends the duration of the Prayer blessing activated from the {link("prayer")} skill."),
         "fairgrounds": ("Fairgrounds", "Unlocks additional Carnival minigames, reduces minigame cooldowns, and increases idle ticket drop chance."),
-        "garden": ("Garden", f"Grants extra {link("farming")} plots for growing crops.")
+        "garden": ("Garden", f"Grants extra {link("farming")} plots for growing crops."),
+        "queue_master": ("Queue Master", "Grants extra queue slots"),
+        "cape_rack": ("Cape Rack", "Benefit from passive capes bonuses while not wearing them"),
+        "artisans_workshop": ("Artisans Workshop", "Preserve secondary crafting materials"),
+        "chronos_spire": ("Chronos Spire", "Reduce player sessions duration")
     }
     # Add title/description to buildings dictionary
     for building_key, data in buildings.items():
